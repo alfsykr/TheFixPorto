@@ -15,6 +15,7 @@ import tempmonitoringImage from "../assets/images/Temp-Monitoring.jpg";
 import userperpusImage from "../assets/images/user-perpus.png";
 import raportImage from "../assets/images/Raport.png";
 import inventoryImage from "../assets/images/Inventory.png";
+import jfaaImage from "../assets/images/Web_JFAA.png";
 
 interface Project {
   id: number;
@@ -38,6 +39,16 @@ const Projects: React.FC = () => {
   }, [isInView, hasBeenInView]);
 
   const projects: Project[] = [
+    {
+      id: 13,
+      title: "JFAA Personnel Management System",
+      description:
+        "A comprehensive personnel management system for Jabatan Fungsional Analis Anggaran (JFAA) that includes employee data management, SKP (Performance Assessment), PAK (Credit Assessment), IKI Mandatory integration, and multi-role user management across Kementerian/Lembaga.",
+      image: jfaaImage,
+      techs: ["MySQL", "ExpressJS", "Vue.js", "Tailwind CSS"],
+      demoLink: "#",
+      codeLink: "#",
+    },
     {
       id: 4,
       title: "CPU and Room Temperature Monitoring System",
@@ -298,6 +309,9 @@ const Projects: React.FC = () => {
                         Modbus: "bg-yellow-700",
                         RS485: "bg-gray-500",
                         ESP32: "bg-blue-800",
+                        "Vue.js": "bg-emerald-500",
+                        "Tailwind CSS": "bg-teal-400",
+                        NodeJS: "bg-green-600",
                         "Servo Motors": "bg-yellow-600 text-gray-900",
                         Robotics: "bg-emerald-600",
                         RFID: "bg-pink-500",
